@@ -1,4 +1,4 @@
-# EdgeClass AI 🎓
+# EdgeClass AI 
 
 > **Offline-first AI tutoring system powered by Gemma 4 — built for students in low-resource environments**
 
@@ -9,22 +9,22 @@
 
 ---
 
-## ✨ Features
+##  Features
 
 | Feature | Description |
 |---------|-------------|
-| 🤖 **AI Tutor** | Ask any question in English or Kiswahili |
-| 🎙️ **Voice Chat** | Speak → AI answers back in speech |
-| 📷 **Scan Questions** | Point camera at exam paper → get solution |
-| 📚 **RAG** | Load your own textbooks into AI memory |
-| 🧪 **Quiz Generator** | Generate MCQ practice tests on any topic |
-| 👨‍🏫 **Teacher Dashboard** | Track student progress + weak topics |
-| 📱 **QR Classroom** | Join sessions over local Wi-Fi — no internet |
-| 🔧 **Tool Use** | Built-in calculator & sandboxed Python runner |
+|  **AI Tutor** | Ask any question in English or Kiswahili |
+|  **Voice Chat** | Speak → AI answers back in speech |
+|  **Scan Questions** | Point camera at exam paper → get solution |
+|  **RAG** | Load your own textbooks into AI memory |
+|  **Quiz Generator** | Generate MCQ practice tests on any topic |
+|  **Teacher Dashboard** | Track student progress + weak topics |
+|  **QR Classroom** | Join sessions over local Wi-Fi — no internet |
+|  **Tool Use** | Built-in calculator & sandboxed Python runner |
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 [Flutter App (Android/Windows)]
@@ -40,7 +40,7 @@
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 See **[docs/setup.md](docs/setup.md)** for full installation guide.
 
@@ -80,14 +80,14 @@ edgeclass-ai/
 
 ---
 
-## 🌍 Language Support
+##  Language Support
 
 - ✅ English (EN)
 - ✅ Kiswahili (SW) — auto-detected
 
 ---
 
-## 📱 Target Devices
+##  Target Devices
 
 - Android phones (API 21+)
 - Windows/Linux laptops
@@ -95,6 +95,6 @@ edgeclass-ai/
 
 ---
 
-## 📄 License
+##  License
 
 MIT — Free to use, modify, and distribute for educational purposes.
