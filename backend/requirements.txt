@@ -1,0 +1,41 @@
+# EdgeClass AI — Backend Dependencies
+# Core API
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# LLM (Ollama client)
+ollama==0.2.1
+
+# RAG & Embeddings
+faiss-cpu==1.8.0
+sentence-transformers==3.0.1
+langchain==0.2.5
+langchain-community==0.2.5
+pypdf==4.2.0
+tiktoken==0.7.0
+
+# STT — Vosk (offline)
+vosk==0.3.45
+soundfile==0.12.1
+
+# TTS — Coqui TTS
+TTS==0.22.0
+
+# Language detection
+langdetect==1.0.9
+
+# Image processing
+Pillow==10.3.0
+pytesseract==0.3.10
+
+# Database
+aiosqlite==0.20.0
+
+# Pydantic settings
+pydantic-settings==2.2.1
+
+# Utilities
+httpx==0.27.0
+numpy==1.26.4
+scipy==1.13.1
